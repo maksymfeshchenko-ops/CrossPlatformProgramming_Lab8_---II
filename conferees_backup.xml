@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="Windows-1251" standalone="no"?>
+<RegisteredConferees>
+  <Conferee>
+    <name>Іван</name>
+    <familyName>Іванов</familyName>
+    <placeOfWork>ФТФ</placeOfWork>
+    <reportTitle>Розподілені системи на Java RMI</reportTitle>
+    <email>ivanov@ftf.edu.ua</email>
+  </Conferee>
+</RegisteredConferees>
